@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "files": {
-    "AGENTS.md": "0160bb07518cc59f53f881bc5183dc4ee8709cff7323f4d9c1f53a2a0a9675dd"
+    "AGENTS.md": "6f8d8bf1e9878a8080f7454ae9f0797732a3ce2aca4b6271f7d6a78654c3da8e"
   },
-  "compatibility": "AGENTS.md: only ASM's generated asm:rules section changes, written by asm project sync: the pointer list of shared rules gains rules/temporary-files.md (clean up temporary files and processes; requested by the user on 2026-10-30 as ASM policy for all projects under ~/projects). No local convention changes. Claude Code, OpenCode and Codex all read AGENTS.md. No migration: scripts and tests that leave temporary files or processes behind keep working; ASM's hourly sweep removes their leftovers after 24 hours, and the rule asks for the leak to be fixed at the source.",
+  "compatibility": "ASM-263 and ASM-243 in this project: ASM's generated AGENTS.md sections say they apply only in the ASM dev environment (asm on the PATH); elsewhere agents skip them. The rule pointer list gains bugs-become-issues. Generated text only; the project's own instructions are unchanged. The user approved it as shared policy, with the commit in every enrolled project, on 2026-11-27.",
   "decision": "user-approved-shared"
 }
